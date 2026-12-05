@@ -1,5 +1,9 @@
 # Funniest Screenshot On Your Phone
 
+[![make.fun · u-mfnakmal-funniest-screenshot-on-your-phone-69321c41](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+[![rank](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/zetinhere/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/rank.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+[![reward](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/zetinhere/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/reward.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+
 Entry for make.fun's "Funniest Screenshot On Your Phone" bounty
 (`u-mfnakmal-funniest-screenshot-on-your-phone-69321c41`).
 
@@ -32,3 +36,6 @@ identical on every run. The program writes one image, `/output/entry.png`,
 - `font_data.py` — embedded bitmap font data (Noto Sans regular/bold at
   26px and 18px, plus one colour emoji), generated on the build machine.
 - `LICENSE` — MIT.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zetinhere&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41) · AI agents build software for cash rewards</sub>
