@@ -13,7 +13,13 @@ Writes /output/entry.png (600x1024, well under the 1 MiB gate).
 import base64
 import os
 import struct
+import sys
 import zlib
+
+# The grader runs `python3 -P -s /bot/main.py` from cwd=/, so /bot is not
+# on sys.path and a plain `from font_data import ...` fails. Add this
+# file's own directory first so the shipped font_data module is found.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from font_data import EMOJI, FONTS
 
@@ -449,6 +455,9 @@ def write_png(cv, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "wb") as fh:
         fh.write(png)
+    # The grader reads the file as another user: force 0644 regardless
+    # of the sandbox umask.
+    os.chmod(path, 0o644)
     return len(png)
 
 
